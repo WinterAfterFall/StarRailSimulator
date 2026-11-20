@@ -117,8 +117,10 @@ void charSelector(function<void(int eidolon, function<void(CharUnit *ptr)> lc, f
             charSetup = Anaxa::setup;
         else if (name == "Jade") 
             charSetup = Jade::setup;
-        else if (name == "Jingyuan") 
+        else if (name == "Jingyuan" || name == "JY")
             charSetup = Jingyuan::setup;
+        else if (name == "JingyuanAE" || name == "JYAE") // with Affinitive Eidolon
+            charSetup = Jingyuan::setupAE;
         else if (name == "Rappa") 
             charSetup = Rappa::setup;
         else if (name == "Serval") 
