@@ -8,6 +8,7 @@
 #include".\Preservation\All_Preservation_LC.h"
 #include".\Remembrance\All_Remembrance_LC.h"
 #include".\Elation\All_Elation_LC.h"
+#include".\The_Hunt\All_The_Hunt_LC.h"
 function<void(CharUnit *ptr)> lightConeTemp(double hp,double atk,double def){
     return [=](CharUnit *ptr) {
         ptr->setAllyBaseStats( hp, atk, def);

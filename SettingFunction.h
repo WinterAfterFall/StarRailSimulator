@@ -165,6 +165,10 @@ void charSelector(function<void(int eidolon, function<void(CharUnit *ptr)> lc, f
             charSetup = Luka::setup;
         else if (name == "MortenaxBlade" || name == "MBlade")
             charSetup = MortenaxBlade::setup;
+        else if (name == "Acheron")
+            charSetup = Acheron::setup;
+        else if (name == "AcheronAE") // with Affinitive Eidolon
+            charSetup = Acheron::setupAE;
         else if (name == "Pela") 
             charSetup = Pela::setup;
         else if (name == "SW") 
@@ -185,6 +189,8 @@ void charSelector(function<void(int eidolon, function<void(CharUnit *ptr)> lc, f
         // --- The Hunt ---
         else if (name == "Archer") 
             charSetup = Archer::setup;
+        else if (name == "Ashveil") 
+            charSetup = Ashveil::setup;
 
         // --- Not Found Case ---
         else {
@@ -225,6 +231,12 @@ void lightConeSelector(function<void(CharUnit *ptr)> &lc){
             lightConeFunction = Destruction_Lightcone::FireFly_LC;            
         else if(name == "Fall of an Aeon")
             lightConeFunction = Destruction_Lightcone::Hertashop;
+        else if(name == "Ellen LC" || name == "No Shifts On Rainy Days")
+            lightConeFunction = Destruction_Lightcone::Ellen_LC;
+        else if(name == "Gilgamesh LC" || name == "I Am As You Behold")
+            lightConeFunction = Destruction_Lightcone::Gilgamesh_LC;
+        else if(name == "Yunli LC" || name == "Dance at Sunset")
+            lightConeFunction = Destruction_Lightcone::Yunli_LC;
         else if(name == "Jingliu LC")
             lightConeFunction = Destruction_Lightcone::Jingliu_LC;
         else if(name == "Mydei LC")
@@ -283,6 +295,10 @@ void lightConeSelector(function<void(CharUnit *ptr)> &lc){
             lightConeFunction = Erudition_Lightcone::BP_Erudition;
         else if(name == "Calculus")
             lightConeFunction = Erudition_Lightcone::Calculus;
+        else if(name == "Rin LC" || name == "Flickering Stars")
+            lightConeFunction = Erudition_Lightcone::Flickering_Stars;
+        else if(name == "Himeko Nova LC" || name == "A Star That Lights The Night")
+            lightConeFunction = Erudition_Lightcone::HimekoNova_LC;
         else if(name == "Cosmos Fell")
             lightConeFunction = Erudition_Lightcone::Cosmos_Fell;
         else if(name == "Great Cosmic")
@@ -294,7 +310,11 @@ void lightConeSelector(function<void(CharUnit *ptr)> &lc){
         else if(name == "Rappa LC")
             lightConeFunction = Erudition_Lightcone::Rappa_LC;
         else if(name == "THerta LC")
-            lightConeFunction = Erudition_Lightcone::The_Herta_LC;  
+            lightConeFunction = Erudition_Lightcone::The_Herta_LC;
+        else if(name == "Jade LC" || name == "Yet Hope Is Priceless")
+            lightConeFunction = Erudition_Lightcone::Jade_LC;
+        else if(name == "Argenti LC" || name == "An Instant Before A Gaze")
+            lightConeFunction = Erudition_Lightcone::Argenti_LC;
             
         // --- Harmony ---
         else if(name == "Bronya LC")
@@ -327,6 +347,12 @@ void lightConeSelector(function<void(CharUnit *ptr)> &lc){
             lightConeFunction = Nihility_Lightcone::BP2;
         else if(name == "Cipher LC")
             lightConeFunction = Nihility_Lightcone::Cipher_LC;
+        else if(name == "Ashveil LC" || name == "The Finale of a Lie")
+            lightConeFunction = Hunt_Lightcone::Ashveil_LC;
+        else if(name == "Acheron LC" || name == "Along the Passing Shore")
+            lightConeFunction = Nihility_Lightcone::Acheron_LC;
+        else if(name == "MBlade LC" || name == "MortenaxBlade LC" || name == "Reforged in Hellfire")
+            lightConeFunction = Nihility_Lightcone::MortenaxBlade_LC;
         else if(name == "Eyes Of The Prey" || name == "EOTP")
             lightConeFunction = Nihility_Lightcone::EyesOfThePrey;
         else if(name == "Fermata")

@@ -12,3 +12,5 @@
 #include"HertaShop.h"
 #include"Fermata.h"
 #include"Eyes of the Prey.h"
+#include"Acheron_LC.h"
+#include"MortenaxBlade_LC.h"

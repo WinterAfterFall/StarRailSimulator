@@ -38,7 +38,8 @@ namespace DanHengIL{
         };
         // "อยู่ถึงจบเทิร์นของเขา": ได้ในเทิร์นตัวเอง -> จบเทิร์นนี้ · ได้นอกเทิร์น -> จบเทิร์นถัดไปของเขา
         function<int()> untilTurnEnd = [ptr](){
-            return turn->isSameUnit(ptr) ? 0 : 1;
+            // turn == nullptr before the first turn (e.g. an attack at battle start)
+            return (turn && turn->isSameUnit(ptr)) ? 0 : 1;
         };
         // จำนวน hit ตาม kit (ใช้นับ stack อย่างเดียว · ดาเมจไม่แบ่ง hit) · ท่าที่ kit ไม่บอกนับเป็น 1
         function<int(const string&)> hitCount = [](const string &name){
@@ -145,13 +146,12 @@ namespace DanHengIL{
             make_shared<AllyAttackAction>(AType::ULT,ptr,TraceType::BLAST,"DanHengIL Ult",
             [ptr,addSquama](shared_ptr<AllyAttackAction> &act){
                 if(ptr->print) CharCmd::printUltStart("DanHengIL");
-                increaseEnergy(ptr,5);
                 attack(act);
                 addSquama(2);
                 if(ptr->eidolon>=2){
                     addSquama(1);
                     // E2: เลื่อน action 100% — ถ้าอยู่ในเทิร์นตัวเองให้รอจบเทิร์นก่อน (afterTurn) ถ้านอกเทิร์นเลื่อนทันที
-                    if(turn->isSameUnit(ptr))ptr->buffCheck["DanHengIL E2 Advance"] = 1;
+                    if(turn && turn->isSameUnit(ptr))ptr->buffCheck["DanHengIL E2 Advance"] = 1;
                     else actionForward(ptr->atvStats.get(),100);
                 }
             });
@@ -207,7 +207,7 @@ namespace DanHengIL{
             }
             for(Enemy *e : act->targetList){
                 if(e->targetType!=EnemyType::MAIN)continue;
-                if(e->weaknessType[ElementType::IMAGINARY]){
+                if(e->weaknessType[ElementType::IMAGINARY] && !ptr->buffCheck["DanHengIL A6"]){ // guard: nested attack (e.g. Break) must not add it twice
                     buffSingle(dh,{{Stats::CD,AType::NONE,24}});
                     ptr->buffCheck["DanHengIL A6"] = 1;
                 }

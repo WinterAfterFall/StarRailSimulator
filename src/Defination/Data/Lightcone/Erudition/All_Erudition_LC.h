@@ -8,3 +8,7 @@
 #include"GreatCosmic.h"
 #include"Anaxa_LC.h"
 #include"Passkey.h"
+#include"Flickering_Stars.h"
+#include"HimekoNova_LC.h"
+#include"Jade_LC.h"
+#include"Argenti_LC.h"

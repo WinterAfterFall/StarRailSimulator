@@ -12,3 +12,6 @@
 #include "The Moles.h"
 #include "Secret_Vow.h"
 #include "Secret_Vow_Nobuff.h"
+#include "Ellen_LC.h"
+#include "Gilgamesh_LC.h"
+#include "Yunli_LC.h"
