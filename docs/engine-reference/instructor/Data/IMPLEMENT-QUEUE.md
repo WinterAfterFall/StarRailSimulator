@@ -10,7 +10,7 @@
 | 2 | **Fugue** | มี (`Nihility/Fugue.h`) | มี | มีอยู่แล้ว ยังไม่ได้สำรวจ |
 | 3 | **FireFly** | มี (`Destruction/FireFly.h`) | มี | มีอยู่แล้ว — ดู `Character/Destruction/FireFly.md` |
 | 4 | **Huohuo** | มี (`Abundance/Huohuo.h`) | มี | มีอยู่แล้ว ยังไม่ได้สำรวจ |
-| 5 | **Welt** | **ไม่มี** | **ไม่มี** | ต้อง research ก่อน |
+| 5 | **Welt** | มี (`Nihility/Welt.h`) | มี (`welt.md`, kit เก่า) | ทำแล้ว 2026-12-03 จากข้อมูล beta gachabase ID 1004 (kit rework) |
 | 6 | **Lingsha** | **ไม่มี** | **ไม่มี** | ต้อง research ก่อน |
 | 7 | **Acheron** | **ไม่มี** | **ไม่มี** | ต้อง research ก่อน |
 | 8 | **Seele** | **ไม่มี** | **ไม่มี** | ต้อง research ก่อน |
