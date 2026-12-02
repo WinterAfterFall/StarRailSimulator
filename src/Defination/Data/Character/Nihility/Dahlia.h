@@ -126,7 +126,7 @@ namespace Dahlia{
                 buffAllAlly({{Stats::BREAK_EFF,AType::NONE,-50}});
             }
             AllyUnit *ally = turn->canCastToAllyUnit();
-            if(isBuffEnd(ally,"Dahlia A2")){
+            if(ally&&isBuffEnd(ally,"Dahlia A2")){
                 buffSingle(ally,{
                     {Stats::BE,AType::TEMP,-ptr->getBuffNote("Dahlia A2")},
                     {Stats::BE,AType::NONE,-ptr->getBuffNote("Dahlia A2")}});
