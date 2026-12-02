@@ -14,7 +14,7 @@
 | 6 | **Lingsha** | **ไม่มี** | **ไม่มี** | ต้อง research ก่อน |
 | 7 | **Acheron** | **ไม่มี** | **ไม่มี** | ต้อง research ก่อน |
 | 8 | **Seele** | **ไม่มี** | **ไม่มี** | ต้อง research ก่อน |
-| 9 | **Jiaoqiu** | **ไม่มี** | **ไม่มี** | ต้อง research ก่อน |
+| 9 | **Jiaoqiu** | มี (`Nihility/Jiaoqiu.h`) | มี (`Nihility/jiaoqiu.md`) | ทำแล้ว 2026-12-02 จากข้อมูล beta gachabase ID 1218 |
 | 10 | **Dan Heng Terrae** | **ไม่มี** | **ไม่มี** | ต้อง research ก่อน (ชื่อเต็มในเกมต้องเช็ค) |
 | 11 | **Evernight** | **ไม่มี** | **ไม่มี** | ตัวใหม่ ต้อง research |
 | 12 | **Ashveil** | **ไม่มี** | **ไม่มี** | ตัวใหม่ ต้อง research |

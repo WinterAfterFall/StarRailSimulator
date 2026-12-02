@@ -165,6 +165,8 @@ void charSelector(function<void(int eidolon, function<void(CharUnit *ptr)> lc, f
             charSetup = Luka::setup;
         else if (name == "MortenaxBlade" || name == "MBlade")
             charSetup = MortenaxBlade::setup;
+        else if (name == "Jiaoqiu")
+            charSetup = Jiaoqiu::setup;
         else if (name == "Acheron")
             charSetup = Acheron::setup;
         else if (name == "AcheronAE") // with Affinitive Eidolon

@@ -4,6 +4,7 @@
 #include"Fugue.h"
 #include"Dahlia.h"
 #include"MortenaxBlade.h"
+#include"Jiaoqiu.h"
 #include"Acheron.h"
 
 //Dot
