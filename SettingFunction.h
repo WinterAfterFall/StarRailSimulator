@@ -233,8 +233,6 @@ void lightConeSelector(function<void(CharUnit *ptr)> &lc){
             lightConeFunction = Destruction_Lightcone::FireFly_LC;            
         else if(name == "Fall of an Aeon")
             lightConeFunction = Destruction_Lightcone::Hertashop;
-        else if(name == "Ellen LC" || name == "No Shifts On Rainy Days")
-            lightConeFunction = Destruction_Lightcone::Ellen_LC;
         else if(name == "Gilgamesh LC" || name == "I Am As You Behold")
             lightConeFunction = Destruction_Lightcone::Gilgamesh_LC;
         else if(name == "Yunli LC" || name == "Dance at Sunset")
@@ -351,10 +349,26 @@ void lightConeSelector(function<void(CharUnit *ptr)> &lc){
             lightConeFunction = Nihility_Lightcone::Cipher_LC;
         else if(name == "Ashveil LC" || name == "The Finale of a Lie")
             lightConeFunction = Hunt_Lightcone::Ashveil_LC;
+        else if(name == "Archer LC" || name == "The Hell Where Ideals Burn")
+            lightConeFunction = Hunt_Lightcone::Archer_LC;
+        else if(name == "Cruising" || name == "Cruising in the Stellar Sea"){
+            cout<<"Select superimpose value : "<<endl;
+            cin>>superimpose;
+            cout<<"Is enemy HP <= 50% (100% Uptime) : "<<endl;
+            lc = Hunt_Lightcone::Cruising_in_the_Stellar_Sea(superimpose,askYesNo());
+            return;
+        }
+        // --- Preservation ---
+        else if(name == "Texture of Memories")
+            lightConeFunction = Preservation_Lightcone::Texture_of_Memories;
+        else if(name == "DHPT LC" || name == "Though Worlds Apart")
+            lightConeFunction = Preservation_Lightcone::Though_Worlds_Apart;
         else if(name == "Acheron LC" || name == "Along the Passing Shore")
             lightConeFunction = Nihility_Lightcone::Acheron_LC;
         else if(name == "MBlade LC" || name == "MortenaxBlade LC" || name == "Reforged in Hellfire")
             lightConeFunction = Nihility_Lightcone::MortenaxBlade_LC;
+        else if(name == "Dahlia LC" || name == "Never Forget Her Flame")
+            lightConeFunction = Nihility_Lightcone::Dahlia_LC;
         else if(name == "Eyes Of The Prey" || name == "EOTP")
             lightConeFunction = Nihility_Lightcone::EyesOfThePrey;
         else if(name == "Fermata")
@@ -398,6 +412,12 @@ void lightConeSelector(function<void(CharUnit *ptr)> &lc){
             lightConeFunction = Remembrance_Lightcone::SweatNowCryLess;
         else if(name == "Victory In Blink" || name == "VIB")
             lightConeFunction = Remembrance_Lightcone::Victory_In_Blink;
+        else if(name == "RobinSummeretto LC" || name == "Rise and Sing")
+            lightConeFunction = Remembrance_Lightcone::RobinSummeretto_LC;
+        else if(name == "Cyrene LC" || name == "This Love, Forever")
+            lightConeFunction = Remembrance_Lightcone::Cyrene_LC;
+        else if(name == "Evernight LC" || name == "To Evernight's Stars")
+            lightConeFunction = Remembrance_Lightcone::Evernight_LC;
 
 
         else {

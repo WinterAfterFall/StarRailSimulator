@@ -8,3 +8,6 @@ namespace Remembrance_Lightcone{
 #include"Castorice_LC.h"
 #include"RemembranceHertaShop.h"
 #include"Hyacnine_LC.h"
+#include"RobinSummeretto_LC.h"
+#include"Cyrene_LC.h"
+#include"Evernight_LC.h"
